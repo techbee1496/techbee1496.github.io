@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Open MyApp</title>
+<script>
+      function openApp() {
+        // Try to open the app using your scheme
+        window.location = "myapp://product?id=123";
+ 
+        // Redirect to Play Store if app not installed
+        setTimeout(function () {
+          window.location =
+            "https://play.google.com/store/apps/details?id=com.example.dynamic_links";
+        }, 2000);
+      }
+</script>
+</head>
+<body onload="openApp()">
+<h2>Redirecting to app...</h2>
+</body>
+</html>
